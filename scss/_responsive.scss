@@ -1,0 +1,246 @@
+// Responsive Design - Mobile First
+
+// Tablets - 768px+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-image {
+    width: 250px;
+    height: 250px;
+  }
+  
+  .skills-description {
+    margin: 0 auto 3rem;
+    max-width: 800px;
+  }
+  
+  .main-content {
+    padding: 3rem 2rem;
+  }
+  
+  .contact-container {
+    max-width: 700px;
+    padding: 3rem;
+  }
+  
+  .contact-title {
+    font-size: 3rem;
+  }
+  
+  .form-sections-container {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .form-section {
+    flex: 1;
+  }
+  
+  .submit-btn {
+    width: auto;
+    min-width: 200px;
+    align-self: center;
+  }
+  
+  .contact-info {
+    margin-top: 4rem;
+  }
+  
+  .info-items {
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+  
+  .info-item {
+    flex: 1;
+    max-width: 300px;
+    min-width: 250px;
+  }
+  
+  // Sobre Mi - Tablets
+  .contenedor-sobreMi {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+      "texto1 img1"
+      "img2 texto2";
+    gap: 4rem;
+    align-items: center;
+  }
+  
+  .texto-inicio-sobremi {
+    grid-area: texto1;
+    
+    h1 {
+      font-size: 3rem;
+      text-align: left;
+    }
+  }
+  
+  .img-sobremi {
+    grid-area: img1;
+  }
+  
+  .img2-sobremi {
+    grid-area: img2;
+  }
+  
+  .texto-inicio-sobremi2 {
+    grid-area: texto2;
+    
+    h1 {
+      font-size: 3rem;
+      text-align: left;
+    }
+  }
+}
+
+// Desktop - 992px+
+@media (min-width: 992px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .hero-image {
+    width: 300px;
+    height: 300px;
+  }
+  
+  .skill-item {
+    margin-bottom: 0;
+  }
+  
+  .navbar-nav {
+    margin-right: 2rem;
+  }
+  
+  .main-content {
+    padding: 4rem 3rem;
+  }
+  
+  .contact-container {
+    max-width: 900px;
+    padding: 4rem;
+  }
+  
+  .contact-title {
+    font-size: 3.5rem;
+  }
+  
+  .form-group {
+    margin-bottom: 2rem;
+  }
+  
+  .form-input {
+    padding: 1.2rem;
+    font-size: 1.1rem;
+  }
+  
+  .form-select {
+    padding: 1.2rem;
+    font-size: 1.1rem;
+  }
+  
+  .form-textarea {
+    padding: 1.2rem;
+    font-size: 1.1rem;
+  }
+  
+  .submit-btn {
+    padding: 1.2rem 3rem;
+    font-size: 1.2rem;
+  }
+  
+  .info-items {
+    gap: 2rem;
+  }
+  
+  // Sobre Mi - Desktop
+  .contenedor-sobreMi {
+    padding: 0 3rem;
+    gap: 5rem;
+  }
+  
+  .texto-inicio-sobremi {
+    padding: 4rem;
+    
+    h1 {
+      font-size: 3.5rem;
+    }
+    
+    p {
+      font-size: 1.2rem;
+    }
+  }
+  
+  .texto-inicio-sobremi2 {
+    padding: 4rem;
+    
+    h1 {
+      font-size: 3.5rem;
+    }
+    
+    p {
+      font-size: 1.2rem;
+    }
+  }
+  
+  .img-sobremi {
+    max-width: 450px;
+    height: 450px;
+  }
+  
+  .img-sobremi2 {
+    max-width: 450px;
+    height: 450px;
+  }
+}
+
+// Large Desktop - 1200px+
+@media (min-width: 1200px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  
+  .container-xl {
+    max-width: 1400px;
+  }
+  
+  .contact-container {
+    max-width: 1100px;
+  }
+  
+  .main-content {
+    padding: 5rem 4rem;
+  }
+  
+  // Sobre Mi - Large Desktop
+  .contenedor-sobreMi {
+    padding: 0 4rem;
+    gap: 6rem;
+  }
+  
+  .texto-inicio-sobremi {
+    padding: 5rem;
+  }
+  
+  .texto-inicio-sobremi2 {
+    padding: 5rem;
+  }
+  
+  .img-sobremi {
+    max-width: 500px;
+    height: 500px;
+  }
+  
+  .img-sobremi2 {
+    max-width: 500px;
+    height: 500px;
+  }
+}

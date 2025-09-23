@@ -1,0 +1,57 @@
+// Hero Section - Index
+.hero-section {
+  background-color: $background-color_1;
+  min-height: 100vh;
+  padding: 2rem 0;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  background: linear-gradient(45deg, var(--accent-color), var(--text-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: $color_3;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.hero-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--accent-color);
+  box-shadow: 0 10px 30px rgba(0, 173, 181, 0.3);
+}
+
+// Social Links
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  
+  a {
+    color: $color_1;
+    font-size: 2rem;
+    padding: 0.5rem;
+    border-radius: 50%;
+    background-color: $background-color_4;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    
+    &:hover {
+        color: $color_2;
+        background-color: $background-color_3;
+    }
+  }
+}

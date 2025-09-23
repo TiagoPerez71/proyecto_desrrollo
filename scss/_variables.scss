@@ -1,0 +1,37 @@
+// Variables de colores
+$color_1: var(--text-light);
+$color_2: var(--accent-color);
+$color_3: var(--text-muted);
+$color_4: white;
+$color_5: rgba(255, 255, 255, 0.8);
+
+// Variables de fuentes
+$font-family_1: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$font-family_2: inherit;
+
+// Variables de fondos
+$background-color_1: var(--primary-bg);
+$background-color_2: var(--secondary-bg);
+$background-color_3: rgba(0, 173, 181, 0.2);
+$background-color_4: var(--hover-accent);
+$background-color_5: var(--card-bg);
+$background-color_6: var(--accent-color);
+$background-color_7: var(--input-bg);
+$background-color_8: rgba(0, 173, 181, 0.15);
+$background-color_9: var(--border-color);
+
+// Variables de bordes
+$border-color_1: var(--accent-color);
+
+// Variables CSS - Tema oscuro
+:root {
+  --primary-bg: #1E1E1E;
+  --secondary-bg: #111111;
+  --accent-color: #00ADB5;
+  --text-light: #FFFFFF;
+  --text-muted: #7c7c7c;
+  --border-color: #242424;
+  --input-bg: #2a2a2a;
+  --card-bg: #2a2a2a;
+  --hover-accent: rgba(0, 173, 181, 0.1);
+}

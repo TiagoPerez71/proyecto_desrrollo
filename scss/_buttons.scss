@@ -1,0 +1,43 @@
+// Botones
+.btn-primary {
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(45deg, var(--accent-color), #00c4cc);
+  color: $color_1;
+  border: 2px solid transparent;
+  
+  &:hover {
+    color: $color_1;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0, 173, 181, 0.4);
+  }
+}
+
+.btn-secondary {
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: $color_2;
+  border: 2px solid var(--accent-color);
+  
+  &:hover {
+    background: var(--accent-color);
+    color: $color_1;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0, 173, 181, 0.3);
+  }
+}

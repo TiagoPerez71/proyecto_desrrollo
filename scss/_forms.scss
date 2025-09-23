@@ -1,0 +1,141 @@
+// Form Styles 
+.contact-form {
+  width: 100%;
+}
+
+.form-sections-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.form-section {
+  background-color: $background-color_4;
+  border: 2px solid var(--accent-color);
+  border-radius: 15px;
+  padding: 2rem 1.5rem 1.5rem;
+  position: relative;
+}
+
+.form-legend {
+  background-color: $background-color_6;
+  color: $color_1;
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  border: none;
+  margin: 0;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  
+  label {
+    display: block;
+    color: $color_1;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+  }
+}
+
+.form-input {
+  width: 100%;
+  padding: 1rem;
+  background-color: $background-color_7;
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  color: $color_1;
+  font-size: 1rem;
+  font-family: $font-family_2;
+  transition: all 0.3s ease;
+  
+  &:focus {
+    outline: none;
+    border-color: $border-color_1;
+    box-shadow: 0 0 15px rgba(0, 173, 181, 0.3);
+  }
+  
+  &::placeholder {
+    color: $color_3;
+  }
+}
+
+.form-select {
+  width: 100%;
+  padding: 1rem;
+  background-color: $background-color_7;
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  color: $color_1;
+  font-size: 1rem;
+  font-family: $font-family_2;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  
+  &:focus {
+    outline: none;
+    border-color: $border-color_1;
+    box-shadow: 0 0 15px rgba(0, 173, 181, 0.3);
+  }
+  
+  option {
+    background-color: $background-color_7;
+    color: $color_1;
+  }
+}
+
+.form-textarea {
+  width: 100%;
+  padding: 1rem;
+  background-color: $background-color_7;
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  color: $color_1;
+  font-size: 1rem;
+  font-family: $font-family_2;
+  transition: all 0.3s ease;
+  resize: vertical;
+  min-height: 120px;
+  
+  &:focus {
+    outline: none;
+    border-color: $border-color_1;
+    box-shadow: 0 0 15px rgba(0, 173, 181, 0.3);
+  }
+  
+  &::placeholder {
+    color: $color_3;
+  }
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 1rem 2rem;
+  background: linear-gradient(45deg, var(--accent-color), #00c4cc);
+  border: none;
+  border-radius: 10px;
+  color: $color_1;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 2rem 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    box-shadow: 0 10px 25px rgba(0, 173, 181, 0.4);
+    background: linear-gradient(45deg, #00c4cc, var(--accent-color));
+    transform: translateY(-2px);
+  }
+  
+  &:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+}

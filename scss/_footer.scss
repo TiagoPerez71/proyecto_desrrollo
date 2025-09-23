@@ -1,0 +1,28 @@
+// Footer
+.footer {
+  background-color: $background-color_2;
+  border-top: 3px solid black;
+  padding: 3rem 0 2rem;
+  margin-top: 4rem;
+}
+
+.footer-content {
+  color: $color_1;
+  text-align: center;
+}
+
+.footer-nav {
+  .nav-link {
+    color: $color_2;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    
+    &:hover {
+      color: $color_1;
+    }
+  }
+}
+
+.text-accent {
+  color: $color_2;
+}
