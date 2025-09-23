@@ -39,26 +39,225 @@
     </header>
 
     <main>
-        <section id="sobreMi">
-            <div class="contenedor-sobreMi">
-                <div class="texto-inicio-sobremi">
-                    <h1>Sobre Mi</h1>
-                    <p>Soy [Tu nombre], un creador digital dedicado a construir productos web robustos y eficientes.</p>
-                    <p>Mi camino me ha llevado a dominar el ecosistema de tecnologías front-end. Utilizo HTML, CSS, y JavaScript como base, y me apoyo en herramientas como React y Sass para desarrollar componentes reutilizables y escalables. En cada proyecto, busco el equilibrio perfecto entre estética y funcionalidad.</p>
+        <!-- HERO SECTION -->
+        <section class="about-hero">
+            <div class="container-xl px-4">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-lg-6">
+                        <div class="about-hero-content fade-in">
+                            <h1 class="about-hero-title">Sobre Mí</h1>
+                            <p class="about-hero-subtitle">
+                                Desarrollador Frontend apasionado por crear experiencias web excepcionales
+                            </p>
+                            <p class="about-hero-description">
+                                Soy Tiago Perez, un creador digital dedicado a construir productos web robustos y eficientes. 
+                                Mi enfoque se centra en combinar creatividad y funcionalidad para desarrollar soluciones que realmente impacten.
+                            </p>
+                            <div class="about-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">3+</span>
+                                    <span class="stat-label">Años de Experiencia</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">50+</span>
+                                    <span class="stat-label">Proyectos Completados</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">100%</span>
+                                    <span class="stat-label">Satisfacción</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-hero-image fade-in">
+                            <img src="../assets/img/sujeto.jpg" alt="Tiago Perez" class="hero-profile-img">
+                            <div class="image-decoration"></div>
+                        </div>
+                    </div>
                 </div>
+            </div>
+        </section>
 
-                <div>
-                    <img class="img-sobremi" src="../assets/img/bicho.jpg" alt="">
+        <!-- SKILLS & EXPERIENCE SECTION -->
+        <section class="about-skills">
+            <div class="container-xl px-4">
+                <div class="row g-5">
+                    <div class="col-lg-6">
+                        <div class="skills-content fade-in">
+                            <h2 class="section-title">Mi Experiencia</h2>
+                            <p class="section-description">
+                                Mi camino me ha llevado a dominar el ecosistema de tecnologías front-end. 
+                                Utilizo HTML, CSS, y JavaScript como base, y me apoyo en herramientas como React y Sass 
+                                para desarrollar componentes reutilizables y escalables.
+                            </p>
+                            
+                            <div class="skill-bars">
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span class="skill-name">HTML/CSS</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span class="skill-name">JavaScript</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span class="skill-name">React</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span class="skill-name">UI/UX Design</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="passion-content fade-in">
+                            <h2 class="section-title">Mi Pasión</h2>
+                            <p class="section-description">
+                                Programador con una mentalidad de diseñador, siempre buscando resolver problemas de manera creativa. 
+                                Mi curiosidad por cómo funcionan las cosas me llevó a la programación.
+                            </p>
+                            
+                            <div class="passion-items">
+                                <div class="passion-item">
+                                    <div class="passion-icon">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <div class="passion-text">
+                                        <h4>Código Limpio</h4>
+                                        <p>Me encanta el desafío de escribir código limpio y optimizado</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="passion-item">
+                                    <div class="passion-icon">
+                                        <i class="fas fa-palette"></i>
+                                    </div>
+                                    <div class="passion-text">
+                                        <h4>Diseño UI/UX</h4>
+                                        <p>Disfruto del proceso de convertir un diseño en una experiencia fluida</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="passion-item">
+                                    <div class="passion-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <div class="passion-text">
+                                        <h4>Innovación</h4>
+                                        <p>Siempre perfeccionando mis habilidades para llevar ideas al siguiente nivel</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="img2-sobremi">
-                    <img class="img-sobremi2" src="../assets/img/bicho.jpg" alt="">
+        <!-- VALUES SECTION -->
+        <section class="about-values">
+            <div class="container-xl px-4">
+                <div class="row">
+                    <div class="col-12 text-center mb-5">
+                        <h2 class="section-title fade-in">Mis Valores</h2>
+                        <p class="section-description fade-in">
+                            Los principios que guían mi trabajo y mi enfoque profesional
+                        </p>
+                    </div>
                 </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="value-card fade-in">
+                            <div class="value-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h3>Excelencia</h3>
+                            <p>
+                                Busco la perfección en cada proyecto, asegurándome de que cada detalle 
+                                contribuya a una experiencia excepcional.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="value-card fade-in" style="animation-delay: 0.2s;">
+                            <div class="value-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Colaboración</h3>
+                            <p>
+                                Creo en el poder del trabajo en equipo y la comunicación abierta 
+                                para lograr resultados extraordinarios.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="value-card fade-in" style="animation-delay: 0.4s;">
+                            <div class="value-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Aprendizaje</h3>
+                            <p>
+                                Me mantengo actualizado con las últimas tecnologías y tendencias 
+                                para ofrecer siempre las mejores soluciones.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                <div class="texto-inicio-sobremi2">
-                    <h1>Sobre Mi</h1>
-                    <p>Programador con una mentalidad de diseñador, siempre buscando resolver problemas de manera creativa.</p>
-                    <p>Mi curiosidad por cómo funcionan las cosas me llevó a la programación. Me encanta el desafío de escribir código limpio y optimizado, y disfruto del proceso de convertir un diseño en una experiencia de usuario fluida. Cuando no estoy escribiendo código, estoy perfeccionando mis habilidades en diseño con Figma para llevar mis ideas al siguiente nivel.</p>
+        <!-- CTA SECTION -->
+        <section class="about-cta">
+            <div class="container-xl px-4">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <div class="cta-content fade-in">
+                            <h2 class="cta-title">¿Tienes un proyecto en mente?</h2>
+                            <p class="cta-description">
+                                Me encantaría conocer tu visión y ayudarte a convertirla en realidad
+                            </p>
+                            <div class="cta-buttons">
+                                <a href="./contacto.html" class="btn-primary">
+                                    <i class="fas fa-envelope"></i>
+                                    Trabajemos Juntos
+                                </a>
+                                <a href="./portafolio.html" class="btn-secondary">
+                                    <i class="fas fa-eye"></i>
+                                    Ver Mi Trabajo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>

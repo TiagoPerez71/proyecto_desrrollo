@@ -39,21 +39,153 @@
     </header>
 
     <main>
-        <section>
-            <div>
-                <h2>Servicio 1</h2>
-                <img src="" alt="imagen servicio 1">
-                <p>INFO SOBRE EL SERVICIO 1</p>
+        <!-- HERO SECTION PARA SERVICIOS -->
+        <section class="hero-section" id="servicios-hero">
+            <div class="container-xl px-4">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-12 text-center fade-in">
+                        <h1 class="hero-title display-2 mb-4">Mis Servicios</h1>
+                        <p class="hero-subtitle fs-4 mb-5">Soluciones completas para llevar tu proyecto web al siguiente nivel</p>
+                    </div>
+                </div>
             </div>
-            <div>
-                <h2>Servicio 2</h2>
-                <img src="" alt="imagen servicio 2">
-                <p>INFO SOBRE EL SERVICIO 2</p>
+        </section>
+
+        <!-- SERVICIOS SECTION -->
+        <section class="services-section" id="servicios">
+            <div class="container-xl px-4">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="services-title display-4 text-center mb-5">¿Qué puedo hacer por ti?</h2>
+                    </div>
+                </div>
+                
+                <!-- Bootstrap Grid para servicios -->
+                <div class="row g-5">
+                    <!-- Servicio 1 - Desarrollo Web Frontend -->
+                    <div class="col-12 col-lg-4">
+                        <div class="service-card h-100 fade-in">
+                            <div class="service-icon mb-4">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <img src="../assets/img/desarrolloweb.jpg" alt="Desarrollo Web Frontend" class="service-image mb-4">
+                            <div class="service-content">
+                                <h3 class="service-title h4 mb-3">Desarrollo Web Frontend</h3>
+                                <p class="service-description mb-4">
+                                    Creo interfaces de usuario modernas, responsivas y funcionales utilizando las últimas tecnologías web. 
+                                    HTML5 semántico, CSS3 avanzado, JavaScript ES6+ y frameworks como React para experiencias interactivas excepcionales.
+                                </p>
+                                <ul class="service-features">
+                                    <li>Diseño responsivo para todos los dispositivos</li>
+                                    <li>Optimización de rendimiento y SEO</li>
+                                    <li>Código limpio y mantenible</li>
+                                    <li>Integración con APIs REST</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Servicio 2 - Diseño UI/UX -->
+                    <div class="col-12 col-lg-4">
+                        <div class="service-card h-100 fade-in">
+                            <div class="service-icon mb-4">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                            <img src="../assets/img/uxui.webp" alt="Diseño UI/UX" class="service-image mb-4">
+                            <div class="service-content">
+                                <h3 class="service-title h4 mb-3">Diseño UI/UX</h3>
+                                <p class="service-description mb-4">
+                                    Diseño experiencias de usuario centradas en las necesidades del usuario final. 
+                                    Desde wireframes hasta prototipos interactivos, creo interfaces intuitivas que convierten visitantes en clientes.
+                                </p>
+                                <ul class="service-features">
+                                    <li>Investigación y análisis de usuarios</li>
+                                    <li>Prototipado en Figma</li>
+                                    <li>Design Systems y guías de estilo</li>
+                                    <li>Testing de usabilidad</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Servicio 3 - Mantenimiento y Optimización -->
+                    <div class="col-12 col-lg-4">
+                        <div class="service-card h-100 fade-in">
+                            <div class="service-icon mb-4">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <img src="../assets/img/desarrolloweb.jpg" alt="Mantenimiento y Optimización" class="service-image mb-4">
+                            <div class="service-content">
+                                <h3 class="service-title h4 mb-3">Mantenimiento y Optimización</h3>
+                                <p class="service-description mb-4">
+                                    Mantengo tu sitio web actualizado, seguro y funcionando al máximo rendimiento. 
+                                    Desde actualizaciones de contenido hasta optimización de velocidad y mejoras continuas.
+                                </p>
+                                <ul class="service-features">
+                                    <li>Actualizaciones de seguridad</li>
+                                    <li>Optimización de velocidad de carga</li>
+                                    <li>Análisis de métricas y rendimiento</li>
+                                    <li>Soporte técnico continuo</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div>
-                <h2>Servicio 3</h2>
-                <img src="" alt="imagen servicio 3">
-                <p>INFO SOBRE EL SERVICIO 3</p>
+        </section>
+
+        <!-- PROCESO DE TRABAJO SECTION -->
+        <section class="process-section" id="proceso">
+            <div class="container-xl px-4">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="process-title display-4 text-center mb-5">Mi Proceso de Trabajo</h2>
+                    </div>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-6 col-md-3">
+                        <div class="process-step text-center fade-in">
+                            <div class="step-number">01</div>
+                            <h4>Consulta</h4>
+                            <p>Conversamos sobre tus necesidades y objetivos</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="process-step text-center fade-in">
+                            <div class="step-number">02</div>
+                            <h4>Planificación</h4>
+                            <p>Diseño la estrategia y estructura del proyecto</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="process-step text-center fade-in">
+                            <div class="step-number">03</div>
+                            <h4>Desarrollo</h4>
+                            <p>Codifico y diseño tu solución web personalizada</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="process-step text-center fade-in">
+                            <div class="step-number">04</div>
+                            <h4>Entrega</h4>
+                            <p>Lanzamiento y soporte continuo para tu proyecto</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="cta-section" id="cta">
+            <div class="container-xl px-4">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h2 class="cta-title display-4 mb-4">¿Listo para comenzar?</h2>
+                        <p class="cta-subtitle fs-5 mb-5">Hablemos sobre tu próximo proyecto web</p>
+                        <a href="./contacto.html" class="btn btn-primary btn-lg">Contactar Ahora</a>
+                    </div>
+                </div>
             </div>
         </section>
     </main>

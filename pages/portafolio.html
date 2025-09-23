@@ -39,47 +39,310 @@
     </header>
 
     <main>
-        <section id="Portafolio">
-            <h1>Portafolio</h1>
-            <p>explicacion breve y generica de proyectos, maquetas, trabajos destacados</p>
+        <!-- HERO SECTION PARA PORTAFOLIO -->
+        <section class="hero-section" id="portafolio-hero">
+            <div class="container-xl px-4">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-12 text-center fade-in">
+                        <h1 class="hero-title display-2 mb-4">Mi Portafolio</h1>
+                        <p class="hero-subtitle fs-4 mb-5">Una selección de proyectos web que demuestran mi pasión por crear experiencias digitales excepcionales</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <article class="proyecto">
-                <img src="" alt="imagen del proyecto 1">
-                <h3>Proyecto 1</h3>
-                <p>Descripcion del proyecto 1</p>
+        <!-- PROYECTOS SECTION -->
+        <section class="portfolio-section" id="proyectos">
+            <div class="container-xl px-4">
+                <!-- Bootstrap Grid para proyectos -->
+                <div class="row g-4">
+                    <!-- Proyecto 1 -->
+                    <div class="col-12 col-lg-4 portfolio-item" data-category="web react">
+                        <article class="project-card fade-in">
+                            <div class="project-image-wrapper">
+                                <img src="../assets/img/ecommerce.webp" alt="Proyecto E-Commerce" class="project-image">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="project-link" aria-label="Ver proyecto">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="#" class="project-link" aria-label="Ver código">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-tags">
+                                    <span class="tag">React</span>
+                                    <span class="tag">CSS3</span>
+                                    <span class="tag">JavaScript</span>
+                                </div>
+                                <h3 class="project-title">E-Commerce Platform</h3>
+                                <p class="project-description">Plataforma de comercio electrónico completa desarrollada con React. Incluye carrito de compras, sistema de pagos y panel de administración.</p>
+                                
+                                <details class="project-details">
+                                    <summary class="details-summary">Ver más detalles</summary>
+                                    <div class="details-content">
+                                        <h4 class="details-title">Características del Proyecto</h4>
+                                        <ul class="details-list">
+                                            <li>Diseño responsivo y moderno</li>
+                                            <li>Integración con API REST</li>
+                                            <li>Sistema de autenticación</li>
+                                            <li>Optimización SEO</li>
+                                            <li>Panel de administración</li>
+                                        </ul>
+                                        <p class="details-description">
+                                            Este proyecto fue desarrollado para una startup local, enfocándose en la experiencia del usuario y la conversión de ventas. Se implementaron técnicas de optimización de rendimiento y se logró un 95% en PageSpeed Insights.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+                    </div>
 
-                <details class="details">
-                    <summary class="summary">Ver más</summary>
-                    <h4 class="pTitulo">Detalles del Proyecto 1</h4>
-                    <p class="pDescripcion">Explicación completa del proyecto, objetivos, etc</p>
-                </details>
-            </article>
+                    <!-- Proyecto 2 -->
+                    <div class="col-12 col-lg-4 portfolio-item" data-category="design web">
+                        <article class="project-card fade-in">
+                            <div class="project-image-wrapper">
+                                <img src="../assets/img/restaurante.webp" alt="Proyecto Restaurant" class="project-image">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="project-link" aria-label="Ver proyecto">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="#" class="project-link" aria-label="Ver código">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-tags">
+                                    <span class="tag">HTML5</span>
+                                    <span class="tag">SASS</span>
+                                    <span class="tag">Bootstrap</span>
+                                </div>
+                                <h3 class="project-title">Restaurant La Mesa</h3>
+                                <p class="project-description">Sitio web elegante para restaurante con sistema de reservas online, menú interactivo y galería de imágenes.</p>
+                                
+                                <details class="project-details">
+                                    <summary class="details-summary">Ver más detalles</summary>
+                                    <div class="details-content">
+                                        <h4 class="details-title">Características del Proyecto</h4>
+                                        <ul class="details-list">
+                                            <li>Diseño visual atractivo y elegante</li>
+                                            <li>Sistema de reservas integrado</li>
+                                            <li>Menú digital interactivo</li>
+                                            <li>Galería de imágenes optimizada</li>
+                                            <li>Integración con redes sociales</li>
+                                        </ul>
+                                        <p class="details-description">
+                                            Desarrollado para un restaurante gourmet, este proyecto se enfocó en transmitir la experiencia culinaria a través del diseño web. Se implementó un sistema de reservas que aumentó las reservas online en un 60%.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+                    </div>
 
-            <article class="proyecto">
-                <img src="" alt="imagen del proyecto 2">
-                <h3>Proyecto 2</h3>
-                <p>Descripcion del proyecto 2</p>
+                    <!-- Proyecto 3 -->
+                    <div class="col-12 col-lg-4 portfolio-item" data-category="react web">
+                        <article class="project-card fade-in">
+                            <div class="project-image-wrapper">
+                                <img src="../assets/img/task.webp" alt="Proyecto Task Manager" class="project-image">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="project-link" aria-label="Ver proyecto">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="#" class="project-link" aria-label="Ver código">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-tags">
+                                    <span class="tag">React</span>
+                                    <span class="tag">Redux</span>
+                                    <span class="tag">Node.js</span>
+                                </div>
+                                <h3 class="project-title">TaskFlow Manager</h3>
+                                <p class="project-description">Aplicación web de gestión de tareas con funcionalidades avanzadas como colaboración en tiempo real y reportes de productividad.</p>
+                                
+                                <details class="project-details">
+                                    <summary class="details-summary">Ver más detalles</summary>
+                                    <div class="details-content">
+                                        <h4 class="details-title">Características del Proyecto</h4>
+                                        <ul class="details-list">
+                                            <li>Dashboard interactivo y personalizable</li>
+                                            <li>Colaboración en tiempo real</li>
+                                            <li>Sistema de notificaciones</li>
+                                            <li>Reportes y análisis de productividad</li>
+                                            <li>Integración con calendarios</li>
+                                        </ul>
+                                        <p class="details-description">
+                                            Aplicación desarrollada para mejorar la productividad de equipos remotos. Implementa tecnologías modernas como WebSockets para actualizaciones en tiempo real y un sistema de estado global con Redux.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+                    </div>
 
-                <details class="details">
-                    <summary class="summary">Ver más</summary>
-                    <h4 class="pTitulo">Detalles del Proyecto 2</h4>
-                    <p class="pDescripcion">Explicación completa del proyecto, objetivos, etc</p>
-                </details>
-            </article>
+                    <!-- Proyecto 4 -->
+                    <div class="col-12 col-lg-4 portfolio-item" data-category="design">
+                        <article class="project-card fade-in">
+                            <div class="project-image-wrapper">
+                                <img src="../assets/img/fitness.webp" alt="Proyecto Mobile App" class="project-image">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="project-link" aria-label="Ver proyecto">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="#" class="project-link" aria-label="Ver prototipo">
+                                            <i class="fab fa-figma"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-tags">
+                                    <span class="tag">Figma</span>
+                                    <span class="tag">UI/UX</span>
+                                    <span class="tag">Prototipo</span>
+                                </div>
+                                <h3 class="project-title">FitTracker Mobile App</h3>
+                                <p class="project-description">Diseño de interfaz y experiencia de usuario para aplicación móvil de fitness con seguimiento de ejercicios y nutrición.</p>
+                                
+                                <details class="project-details">
+                                    <summary class="details-summary">Ver más detalles</summary>
+                                    <div class="details-content">
+                                        <h4 class="details-title">Características del Proyecto</h4>
+                                        <ul class="details-list">
+                                            <li>Investigación de usuarios y personas</li>
+                                            <li>Wireframes y prototipos interactivos</li>
+                                            <li>Design System completo</li>
+                                            <li>Testing de usabilidad</li>
+                                            <li>Guías de implementación</li>
+                                        </ul>
+                                        <p class="details-description">
+                                            Proyecto de diseño UX/UI para una aplicación de fitness. Se realizó investigación de usuarios, creación de personas y testing de usabilidad que resultó en un 92% de satisfacción en las pruebas con usuarios.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+                    </div>
 
-            <article class="proyecto">
-                <img src="" alt="imagen del proyecto 3">
-                <h3>Proyecto 3</h3>
-                <p>Descripcion del proyecto 3</p>
+                    <!-- Proyecto 5 -->
+                    <div class="col-12 col-lg-4 portfolio-item" data-category="web">
+                        <article class="project-card fade-in">
+                            <div class="project-image-wrapper">
+                                <img src="../assets/img/portfolio.webp" alt="Proyecto Portfolio" class="project-image">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="project-link" aria-label="Ver proyecto">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="#" class="project-link" aria-label="Ver código">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-tags">
+                                    <span class="tag">HTML5</span>
+                                    <span class="tag">CSS3</span>
+                                    <span class="tag">JavaScript</span>
+                                </div>
+                                <h3 class="project-title">Creative Portfolio</h3>
+                                <p class="project-description">Portafolio personal para artista digital con galería interactiva, animaciones personalizadas y formulario de contacto.</p>
+                                
+                                <details class="project-details">
+                                    <summary class="details-summary">Ver más detalles</summary>
+                                    <div class="details-content">
+                                        <h4 class="details-title">Características del Proyecto</h4>
+                                        <ul class="details-list">
+                                            <li>Animaciones CSS avanzadas</li>
+                                            <li>Galería con lightbox personalizado</li>
+                                            <li>Formulario de contacto funcional</li>
+                                            <li>Optimización para dispositivos móviles</li>
+                                            <li>Carga progresiva de imágenes</li>
+                                        </ul>
+                                        <p class="details-description">
+                                            Portafolio desarrollado para un artista digital que necesitaba una presencia web única y memorable. Se enfocó en la presentación visual del trabajo artístico con animaciones sutiles que mejoran la experiencia sin distraer del contenido.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+                    </div>
 
-                <details class="details">
-                    <summary class="summary">Ver más</summary>
-                    <h4 class="pTitulo">Detalles del Proyecto 3</h4>
-                    <p class="pDescripcion">Explicación completa del proyecto, objetivos, etc</p>
-                </details>
-            </article>
+                    <!-- Proyecto 6 -->
+                    <div class="col-12 col-lg-4 portfolio-item" data-category="react web">
+                        <article class="project-card fade-in">
+                            <div class="project-image-wrapper">
+                                <img src="../assets/img/weather.webp" alt="Proyecto Weather App" class="project-image">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" class="project-link" aria-label="Ver proyecto">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="#" class="project-link" aria-label="Ver código">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-tags">
+                                    <span class="tag">React</span>
+                                    <span class="tag">API</span>
+                                    <span class="tag">PWA</span>
+                                </div>
+                                <h3 class="project-title">WeatherNow App</h3>
+                                <p class="project-description">Aplicación web progresiva (PWA) del clima con pronósticos detallados, geolocalización y funcionamiento offline.</p>
+                                
+                                <details class="project-details">
+                                    <summary class="details-summary">Ver más detalles</summary>
+                                    <div class="details-content">
+                                        <h4 class="details-title">Características del Proyecto</h4>
+                                        <ul class="details-list">
+                                            <li>Progressive Web App (PWA)</li>
+                                            <li>Geolocalización automática</li>
+                                            <li>Funcionamiento offline</li>
+                                            <li>Integración con API del clima</li>
+                                            <li>Notificaciones push</li>
+                                        </ul>
+                                        <p class="details-description">
+                                            PWA desarrollada con React que proporciona información meteorológica precisa y actualizada. Implementa service workers para funcionalidad offline y utiliza la API de geolocalización para detectar automáticamente la ubicación del usuario.
+                                        </p>
+                                    </div>
+                                </details>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="cta-section" id="cta-portfolio">
+            <div class="container-xl px-4">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h2 class="cta-title display-4 mb-4">¿Te gusta lo que ves?</h2>
+                        <p class="cta-subtitle fs-5 mb-5">Trabajemos juntos en tu próximo proyecto</p>
+                        <div class="cta-buttons">
+                            <a href="./contacto.html" class="btn btn-primary btn-lg me-3">Contactar Ahora</a>
+                            <a href="./servicios.html" class="btn btn-outline-primary btn-lg">Ver Servicios</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
